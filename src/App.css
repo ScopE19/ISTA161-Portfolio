@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background: linear-gradient(135deg, #0d0f14, #222835);
+  color: #e6e6e6;
+  scroll-behavior: smooth;
+}
+
+/* Center entire website */
+.pageWrapper {
+  display: flex;
+  justify-content: center;
+}
+
+/* Main layout grid */
+.layoutGrid {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 60px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 80px 40px;
+}
+
+/* Navigation */
+.sideNav {
+  position: sticky;
+  top: 100px;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sideNav button {
+  background: none;
+  border: none;
+  color: #888;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.sideNav button:hover {
+  color: #fff;
+}
+
+.sideNav button.active {
+  color: #fff;
+  border-left: 2px solid #fff;
+  padding-left: 8px;
+  font-weight: 500;
+}
+
+/* Main content */
+.mainContent {
+  max-width: 800px;
+}
+
+/* Sections */
+.section {
+  margin-bottom: 60px;
+  padding: 40px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.sectionTitle {
+  text-align: center;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.sectionSubtitle {
+  text-align: center;
+  font-weight: 300;
+  color: #aaa;
+  margin-bottom: 40px;
+}
+
+.content {
+  text-align: left;
+  line-height: 1.8;
+}
+
+.content h4 {
+  margin-top: 40px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 8px;
+}
+
+.introBox {
+  border: 1px solid #555;
+  padding: 30px;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+
+/* Responsive */
+@media (max-width: 900px) {
+  .layoutGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .sideNav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    position: relative;
+    top: 0;
+    margin-bottom: 40px;
+  }
+
+  .sideNav button {
+    text-align: center;
+  }
+}
+
+/* Images: make images fit their parent divs and provide utilities */
+.content img,
+.section img,
+.introBox img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+/* Utility: fill a fixed-height container while preserving aspect (cropped if needed) */
+.img-cover {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Utility: fit whole image inside container (no cropping) */
+.img-contain {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
