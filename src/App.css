@@ -145,3 +145,68 @@ body {
   object-fit: contain;
   display: block;
 }
+
+.background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+  background: radial-gradient(circle at center, #1b1b1b, #0a0a0a);
+}
+
+.background span {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.5;
+  animation: float 20s infinite linear;
+}
+
+/* colorful circles */
+
+.background span:nth-child(1) {
+  background: #ff7aa2;
+  top: 20%;
+  left: 10%;
+}
+
+.background span:nth-child(2) {
+  background: #7aa2ff;
+  top: 60%;
+  left: 20%;
+}
+
+.background span:nth-child(3) {
+  background: #9effa1;
+  top: 40%;
+  left: 70%;
+}
+
+.background span:nth-child(4) {
+  background: #ffd27a;
+  top: 80%;
+  left: 60%;
+}
+
+.background span:nth-child(5) {
+  background: #c97aff;
+  top: 10%;
+  left: 80%;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-120px) scale(1.2);
+  }
+  100% {
+    transform: translateY(0px) scale(1);
+  }
+}
