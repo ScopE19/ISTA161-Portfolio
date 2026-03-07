@@ -88,7 +88,7 @@ function App() {
             <Section id="week1" title="Week 1" subtitle="Digitization, Ethics, and Regulation" sectionRef={sectionRefs.week1}>
               <h4>1. Personal Introduction</h4>
               <p> Hello, my name is Danila Oleinikov. I am from Petropavlovsk, Kazakhstan. I am majoring in Information Systems in Management. My favorite possession is probably the DIY arcade stick I made with my dad. You can see it in the photo alongside my cat, Kokos. An old chessboard was used as the body of the stick. I am not very good at working with a rotary hammer, so my dad did all the drilling for the buttons and also helped with wrapping it in vinyl. Everything else was done by me. Playing fighting games with an arcade stick is more fun and exciting for me compared to using a gamepad. Wavedashing as the Mishimas in Tekken using a stick gives me a level of satisfaction that I cannot get otherwise.</p>
-              <img src="./src/assets/Screenshot 2026-01-21 203349.png" alt="" />
+              <img src="./assets/kokos.png" alt="" />
               <h4>2. Digitization vs Digitalization</h4>
               <p> Brennen & Kreiss explain that digitization means converting something non-digital into a digital format, while digitalization refers to how digital technologies transform activities and habits. An example from my life is buying old games that originally existed on discs and now playing as digital files (digitization). Digitalization is how online platforms like Steam changed how I access, store, and play games instead of using physical media.</p>
               <h4>3. Ethical Concerns of Technology</h4>
@@ -102,7 +102,7 @@ function App() {
             <Section id="week2" title="Week 2" subtitle="Data and the Data Life Cycle" sectionRef={sectionRefs.week2}>
               <h4>1. Definition of Data</h4>
               <p>Gutman & Goldmeier (2021) define data as encoded information, meaning knowledge that is given a form so it can be shared with others. I worked on a data project in the ISTA 131 course, where I used the Python libraries pandas and matplotlib to extract and present insights from a dataset. I chose a dataset showing the number of players in different computer games on the Steam platform. It was interesting to observe changes in trends over time, as some games peaked at release and quickly declined, while others continued to grow and become more popular. Working with this kind of data was a new and valuable experience for me. </p>
-              <img src="./src/assets/Screenshot 2026-01-22 1424071.png" alt="" />
+              <img src="./assets/steam.png" alt="" />
               <h4>2. Data Science</h4>
               <p>According to Berman et al., data science is an interdisciplinary field that focuses on extracting knowledge and insight from data and turning it into action by combining statistics, data analysis, computing, and data management. I think it is essential in the digital age because almost every field now relies on data to make decisions, improve systems, and create new knowledge.</p>
               <h4>3. The Data Life Cycle</h4>
